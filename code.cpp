@@ -10,7 +10,7 @@ const char* password = "12346578";
 
 // NTP settings
 const char* ntpServer = "pool.ntp.org";
-const long gmtOffset_sec = 0 * 3600;   
+const long gmtOffset_sec = 0;   
 const int daylightOffset_sec = 0;
 
 // Alarm time
